@@ -1,9 +1,13 @@
 package com.demo.firstdemo;
 
 public class UserService {
-    MySQLDatabase mySQLDatabse = new MySQLDatabase();
+    DataBase dataBase;
+    // Constructor
+    public UserService(DataBase dataBase) {
+        this.dataBase = dataBase;
+    }
     public void saveUser (String user) {
         System.out.println("UserService is saving user");
-        mySQLDatabse.saveToDB(user);
+        dataBase.save(user);
     }
 }

@@ -1,8 +1,8 @@
 package com.demo.firstdemo;
 
-public class MySQLDatabase {
-    public void saveToDB(String user) {
-        System.out.println("MySQLDatabase is saving user");
-        
+public class MySQLDatabase implements DataBase{
+    @Override
+    public void save(String user) {
+        System.out.println("MySQLDatabase is saving user");       
     }
 }
