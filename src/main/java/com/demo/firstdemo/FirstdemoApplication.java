@@ -11,7 +11,13 @@ public class FirstdemoApplication implements CommandLineRunner{
 		SpringApplication.run(FirstdemoApplication.class, args);
 	}
 
-	UserService userService = new UserService(new PostgresDatabase());
+	// Constructor Injection
+	public FirstdemoApplication(UserService userService) {
+		this.userService = userService;
+	}
+	
+	private final UserService userService;
+
 	@Override
 	public void run(String... args) throws Exception {
 		userService.saveUser("Kamran is the user");

@@ -1,5 +1,8 @@
 package com.demo.firstdemo;
 
+import org.springframework.stereotype.Component;
+
+@Component
 public class PostgresDatabase implements DataBase{
     @Override
     public void save(String user) {
