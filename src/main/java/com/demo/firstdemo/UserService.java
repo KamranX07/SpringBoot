@@ -10,7 +10,7 @@ public class UserService {
         this.dataBase = dataBase;
     }
     public void saveUser (String user) {
-        System.out.println("UserService is saving user");
+        System.out.println("UserService is saving user: " + user);
         dataBase.save(user);
     }
 }

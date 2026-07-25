@@ -20,6 +20,6 @@ public class FirstdemoApplication implements CommandLineRunner{
 
 	@Override
 	public void run(String... args) throws Exception {
-		userService.saveUser("Kamran is the user");
+		userService.saveUser("Kamran");
 	}
 }
